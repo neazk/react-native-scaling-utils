@@ -1,6 +1,6 @@
 {
   "name": "@neazk/react-native-scaling-utils",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "React Native scaling utilities for responsive layouts, spacing, and font sizes",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
@@ -29,10 +29,8 @@
   "author": "ibrahim adel",
   "license": "MIT",
   "type": "commonjs",
-  "dependencies": {
-    "react-native": "^0.71.19"
-  },
   "devDependencies": {
+    "react-native": "^0.71.19",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3"
   },
@@ -41,9 +39,9 @@
   },
   "exports": {
     ".": {
+      "types": "./dist/index.d.ts",
       "import": "./dist/index.mjs",
-      "require": "./dist/index.js",
-      "types": "./dist/index.d.ts"
+      "require": "./dist/index.js"
     }
   }
 }

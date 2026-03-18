@@ -124,6 +124,7 @@ You can override them through environment variables before bundling your app.
 
 - Dimensions are updated automatically when the screen size changes.
 - `react-native` is a peer dependency.
+- The package is JS-only and does not require linking any native modules.
 
 ## License 📄
 
